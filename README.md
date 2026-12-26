@@ -25,21 +25,3 @@ Flutter (Riverpod, GoRouter, Drift/SQLite) ve Kotlin (Jetpack Compose, MVVM) ile
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](#)
 
 </div>
-
----
-
-## Şu An Nelerle Uğraşıyorum?
-- **SporLab** ve **Nodos** gibi pratik, offline-first odaklı mobil ürünlerin mimarisini ve arayüzlerini geliştiriyorum.
-- Android tarafında Kotlin ve Jetpack Compose ile modern arayüz/mimari kalıpları, web tarafında ise Socket.IO ile gerçek zamanlı senkronizasyon modülleri üretiyorum.
-
-## Teknoloji Yığını
-| Alan | Araçlar |
-| :--- | :--- |
-| **Mobil** | Flutter, Dart, Kotlin, Jetpack Compose, MVVM, Riverpod, GoRouter, Drift, SQLite |
-| **Web & Gerçek Zamanlı** | React, JavaScript, Socket.IO |
-| **Araçlar** | Git, REST APIs, Linux / macOS |
-
-## Öne Çıkan Repolar
-- **sporlab** — Antrenman, zamanlayıcı ve müsabaka akışı odaklı mobil çalışma.
-- **dynamic_responsive_screen** — Dual-scaling yaklaşımı sunan ekran ölçekleme kiti.
-- **adaptive_router_behavior** — Uyarlanabilir yönlendirme davranışları.
