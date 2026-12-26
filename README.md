@@ -2,9 +2,9 @@
 
 # Merhaba, ben Yücel KURT 👋
 
-**Flutter & Mobil Geliştirici · Offline-First Mimariler · Gerçek Zamanlı Sistemler**
+**Mobile Developer (Flutter & Kotlin) · Offline-First Mimariler · Gerçek Zamanlı Sistemler**
 
-Riverpod, GoRouter ve yerel veritabanlarıyla akıcı mobil uygulamalar; React ve Socket.IO ile canlı senkronizasyon araçları geliştiriyorum.
+Flutter (Riverpod, GoRouter, Drift/SQLite) ve Kotlin (Jetpack Compose, MVVM) ile ölçeklenebilir mobil uygulamalar; React ve Socket.IO ile canlı senkronizasyon araçları geliştiriyorum.
 
 [![GitHub](https://img.shields.io/badge/GitHub-yclkrt-181717?style=flat-square&logo=github)](https://github.com/yclkrt)
 [![Website](https://img.shields.io/badge/QBS-qbs.com.tr-0f172a?style=flat-square)](#)
@@ -15,12 +15,12 @@ Riverpod, GoRouter ve yerel veritabanlarıyla akıcı mobil uygulamalar; React v
 
 ## Şu An Nelerle Uğraşıyorum?
 - **SporLab** ve **Nodos** gibi pratik, offline-first odaklı mobil ürünlerin mimarisini ve arayüzlerini geliştiriyorum.
-- Gerçek zamanlı skor/hakem senkronizasyonu ve modüler UI bileşenleri üzerine çalışıyorum.
+- Android tarafında Kotlin ve Jetpack Compose ile modern arayüz/mimari kalıpları, web tarafında ise Socket.IO ile gerçek zamanlı senkronizasyon modülleri üretiyorum.
 
 ## Teknoloji Yığını
 | Alan | Araçlar |
 | :--- | :--- |
-| **Mobil** | Flutter, Dart, Riverpod, GoRouter, Drift / SQLite |
+| **Mobil** | Flutter, Dart, Kotlin, Jetpack Compose, MVVM, Riverpod, GoRouter, Drift, SQLite |
 | **Web & Gerçek Zamanlı** | React, JavaScript, Socket.IO |
 | **Araçlar** | Git, REST APIs, Linux / macOS |
 
