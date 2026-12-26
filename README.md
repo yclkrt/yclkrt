@@ -14,6 +14,15 @@ Flutter (Riverpod, GoRouter, Drift/SQLite) ve Kotlin (Jetpack Compose, MVVM) ile
 [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](#)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](#)
+[![Drift](https://img.shields.io/badge/Drift-02569B?style=flat-square&logo=dart&logoColor=white)](#)
+[![Room](https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=black)](#)
+[![Realm](https://img.shields.io/badge/Realm-39477F?style=flat-square&logo=realm&logoColor=white)](#)
+[![Hive](https://img.shields.io/badge/Hive-FFA000?style=flat-square&logo=flutter&logoColor=black)](#)
+[![Isar](https://img.shields.io/badge/Isar-00B4AB?style=flat-square&logo=dart&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](#)
 
 </div>
 
