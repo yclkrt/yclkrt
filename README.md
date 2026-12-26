@@ -2,9 +2,9 @@
 
 # Yücel KURT 👨🏻‍💻
 
-**Mobile Developer (Flutter & Kotlin) · Offline-First Mimariler · Gerçek Zamanlı Sistemler**
+**Mobile Developer (Flutter & Kotlin) · Offline-First Architectures · Real-Time Systems**
 
-Flutter (Riverpod, GoRouter, Drift/SQLite) ve Kotlin (Jetpack Compose, MVVM) ile ölçeklenebilir mobil uygulamalar; React ve Socket.IO ile canlı senkronizasyon araçları geliştiriyorum.
+Building scalable mobile apps with Flutter (Riverpod, GoRouter, Drift/SQLite) and Kotlin (Jetpack Compose, MVVM), alongside live synchronization tools with React and Socket.IO.
 
 [![GitHub](https://img.shields.io/badge/GitHub-yclkrt-181717?style=flat-square&logo=github)](https://github.com/yclkrt)
 [![Website](https://img.shields.io/badge/QBS-qbs.com.tr-0f172a?style=flat-square)](#)
