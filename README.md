@@ -1,6 +1,6 @@
 <div align="center">
 
-# Merhaba, ben Yücel KURT 👋
+# Yücel KURT 👨🏻‍💻
 
 **Mobile Developer (Flutter & Kotlin) · Offline-First Mimariler · Gerçek Zamanlı Sistemler**
 
